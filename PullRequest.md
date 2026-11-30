@@ -5,11 +5,17 @@ Leverage the `frontend-design` plugin if available.
 TypeScript:
 - Whenever possible, `null` should be avoided, using `undefined` instead, including for React components' return value.
 - Declare TypeScript types, not interfaces.
+- Unless a library requires using the `class` keyword, avoid it.
+- Unless it results in more complex code, avoid nested functions.
 - Leverage code existing in `src/Util` when possible.
 
+React:
+- Each component should be declared in its own file.
+- Exception to the "avoid nested functions" guideline: a function using values of a React component's scope, such as its props, state or refs, is nested in the component's function.
+
 SCSS: as a general rule, leverage the cascade to mirror the HTML markup as much as possible. More specifically:
-- If an element is a direct child, be specific and include `>`
-- Nest elements by default, until it reaches the `max-nesting-depth` Stylelint limit
+- If an element is a direct child, be specific and include `>`.
+- Nest elements by default, until it reaches the `max-nesting-depth` Stylelint limit.
 
 Following a Pull Request implementation, run the "lint" script declared in package.json.
 

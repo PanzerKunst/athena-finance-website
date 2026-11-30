@@ -15,7 +15,7 @@
 
   h1,
   p {
-    max-width: calc(($vw-md + $vw-lg) / 2); // Better readibility on large screens
+    max-width: calc(($vw-md + $vw-lg) / 2); // Better readability on large screens
   }
 
   h1 + p {
