@@ -3,6 +3,7 @@
 
 /.claude/settings.local.json
 /CLAUDE.md
+/.claude/skills
 
 /.agents/settings.json
 /AGENTS.md
